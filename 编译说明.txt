@@ -9,7 +9,7 @@ Windows 可用 py -3 verify.py 和 py -3 build.py。Python 3.8 或更高版本�
 需要 CTeX、xeCJK、zhnumber、AMS 数学宏包、graphicx、booktabs、needspace、TikZ/PGF、hyperref。
 Linux 下 CTeX 的默认中文字体为 Fandol，由 TeX 发行版提供。
 其他系统可能使用 CTeX 的其他默认字体集，字形或分页可能略有差异。
-西文与数学使用 TeX 的默认字体。图形在主文件中由 TikZ 生成，无外置图像。
+西文与数学使用 TeX 的默认字体。图形在主文件及第二章分章中由 TikZ 生成，无外置图像。
 
 离线查看与离线重编
 
@@ -21,8 +21,9 @@ Linux 下 CTeX 的默认中文字体为 Fandol，由 TeX 发行版提供。
 本版中文字体来源与核对
 
 本版使用 Fandol 0.3（原包 README 的版本记录为 2015-07-18）。
-CTAN 原包下载地址：https://mirrors.ctan.org/fonts/fandol.zip
-下载地址会转到 CTAN 镜像；保留相应版本的原包，可供事先准备离线环境。应安装完整字体集，不能只安装下列三个实际用于本版 PDF 的字体。
+本版对应的 TeX Live 2025 历史归档：https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/tlnet-final/archive/fandol.tar.xz
+同一目录下 fandol.doc.tar.xz 含上游说明和许可。请预装完整字体包；下面三种是本 PDF 实际嵌入的中文字体。
+核验工具与用法：fonts/check_fandol.py（--help），见 fonts/README.md。
 
 以下 SHA-256 对应本次编译使用的未修改原字体文件，已从本地文件逐一计算；它们不是 PDF 内嵌字体子集的散列。
 
@@ -50,4 +51,4 @@ build.py 连续编译三遍，写到 build/谱定理与全等.pdf，随包 PDF �
 也可在根目录直接运行 xelatex -interaction=nonstopmode -halt-on-error 谱定理与全等.tex，重复到引用稳定。
 pdfinfo、pdftotext、pdffonts（Poppler）用于附加检查，不是构建依赖。
 
-随包 PDF 是本次由现行源码编译的 43 页答案讲义。默认双面排版中，章节从右页开始而出现的留白属于正常分页。
+随包 PDF 是本次由现行源码编译的 45 页答案讲义。默认双面排版中，章节从右页开始而出现的留白属于正常分页。
