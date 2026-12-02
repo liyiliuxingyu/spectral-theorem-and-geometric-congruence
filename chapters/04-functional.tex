@@ -6,7 +6,7 @@
  \ell^2&=\left\{x=(x_1,x_2,\ldots):\sum_{n=1}^{\infty}|x_n|^2<\infty\right\},\\
  \|x\|^2&=\sum_{n=1}^{\infty}|x_n|^2.
 \end{align*}
-也可以用函数当向量，例如在 \(L^2[0,1]\) 中用 \(\|f\|^2=\int_0^1|f(t)|^2\,dt\) 衡量长度。两个空间都是希尔伯特空间：有内积，并且按内积给出的范数是完备的。本章内积的计算用实数；谈算子的谱时，可以在相应的复空间中作同样的计算。
+也可以用函数当向量，例如在 \(L^2[0,1]\) 中用 \(\|f\|^2=\int_0^1|f(t)|^2\,dt\) 衡量长度。两个空间都是希尔伯特空间：有内积，并且按内积给出的范数是完备的。例 4.1、4.2、4.4 使用实内积；例 4.3、4.5、4.6 使用复数序列空间。
 
 设 \(T\) 是有界线性算子，若 \(\langle Tx,y\rangle=\langle x,Ty\rangle\) 对所有 \(x,y\) 成立，就称 \(T\) 自伴。若 \(U\) 是满射线性等距，则 \(U^{-1}=U^*\)；在实空间中相当于正交变换，在复空间中称酉变换。令 \(B=U^*TU\)，则
 \[
@@ -195,21 +195,51 @@
 在 \(\ell^2\) 中定义 \((Tx)_n=x_n/n\)。证明 \(T\) 自伴且紧，求它的谱。解释为什么零在谱中，却不是特征值。
 \end{example}
 \begin{solution}
-逐项相乘可得 \(\|Tx\|\leq\|x\|\)，并且
-\(\langle Tx,y\rangle=\sum_n x_n\overline{y_n}/n=\langle x,Ty\rangle\)。
-令 \(T_N\) 只保留前 \(N\) 个输出坐标。它有有限秩，且
+\textbf{先检查这个公式确实定义了算子。}
+这里取复数序列空间，坐标从 $n=1$ 开始，$e_n$ 表示第 $n$ 个标准基向量。
+因为 $0<1/n\leq1$，有
 \[
- \|(T-T_N)x\|^2
- =\sum_{n>N}\frac{|x_n|^2}{n^2}
- \leq \frac{\|x\|^2}{(N+1)^2}.
+ \|Tx\|^2=\sum_{n=1}^{\infty}\frac{|x_n|^2}{n^2}
+ \leq\sum_{n=1}^{\infty}|x_n|^2=\|x\|^2 .
 \]
-取 \(x=e_{N+1}\) 达到等号，所以 \(\|T-T_N\|=1/(N+1)\to0\)，证明 \(T\) 紧。
+所以 $Tx$ 仍在 $\ell^2$ 中，且 $T$ 是有界线性算子。取 $x=e_1$ 可知
+$\|T\|=1$。每个系数 $1/n$ 都是实数，因而可以在复内积的两边移动：
+$\langle Tx,y\rangle=\langle x,Ty\rangle$，即 $T=T^*$。
 
-第 \(n\) 个标准基向量 \(e_n\) 满足 \(Te_n=e_n/n\)。若 \(\lambda\) 不在闭集 \(\{0,1,1/2,\ldots\}\) 中，则 \(\inf_n|1/n-\lambda|>0\)。逐坐标除以 \(1/n-\lambda\) 就是 \(T-\lambda I\) 的有界逆。反过来，\(\lambda=1/n\) 时有非零核；\(\lambda=0\) 时，若存在有界逆，则
+\textbf{截断到底丢掉了多少？}
+令 $T_N$ 保留前 $N$ 个输出，其余全置零。其像包含在
+$\operatorname{span}\{e_1,\ldots,e_N\}$ 中，故 $T_N$ 有限秩，从而紧。
+若 $\|x\|=1$，则
 \[
- 1=\|e_n\|=\|T^{-1}Te_n\|\leq \|T^{-1}\|/n,
+ \|(T-T_N)x\|^2=\sum_{n>N}\frac{|x_n|^2}{n^2}
+ \leq\frac1{(N+1)^2}\sum_{n>N}|x_n|^2
+ \leq\frac1{(N+1)^2}.
 \]
-对大 \(n\) 矛盾。因此谱恰为 \(\{0,1,1/2,\ldots\}\)。但 \(Tx=0\) 强迫每个 \(x_n=0\)，所以零不对应任何非零特征向量。谱记录的是有界可逆性，范围比特征值更广。
+这是对所有单位向量的上界。若取 $x=e_{N+1}$，相减后只剩一个坐标
+$1/(N+1)$，两处不等号同时取等。故精确误差为
+$\|T-T_N\|=1/(N+1)\to0$。紧算子在算子范数下的极限仍紧，所以 $T$ 紧。
+
+\textbf{哪些复数在谱中？}
+$Te_n=e_n/n$，故每个 $1/n$ 都是特征值。反之，若 $Tx=\lambda x$
+且 $x\ne0$，任选一个非零坐标 $x_k$，方程
+$(1/k-\lambda)x_k=0$ 就迫使 $\lambda=1/k$。
+这只算出了特征值；还要问 $T-\lambda I$ 有没有有界逆。
+
+若 $\lambda\notin D:=\{0\}\cup\{1/n:n\geq1\}$，则 $\lambda\ne0$。
+取 $N$ 足够大，使 $n>N$ 时 $1/n<|\lambda|/2$。尾项满足
+$|1/n-\lambda|\geq |\lambda|/2$，前 $N$ 个距离又都是正数。
+于是一切分母都有同一个正下界 $\delta$。对任意 $y\in\ell^2$，令
+\[
+ (Ry)_n=\frac{y_n}{1/n-\lambda},\qquad
+ \|Ry\|^2\leq\delta^{-2}\|y\|^2 .
+\]
+逐坐标代回即知 $(T-\lambda I)R=R(T-\lambda I)=I$，故 $\lambda$ 不在谱中。
+
+最后看 $\lambda=0$。$Tx=0$ 迫使 $x_n=0$ 对所有 $n$ 成立，
+所以零不是特征值。但 $\|e_n\|=1$ 而 $\|Te_n\|=1/n\to0$；
+若有有界逆，就需 $1\leq\|T^{-1}\|/n$ 对所有 $n$ 成立，矛盾。
+因此 $\sigma(T)=D$。基向量 $e_n$ 从未被 $T$ 送到零，
+它们的像却能任意接近零；这正是此例中谱比特征值多出一个点的原因。
 \end{solution}
 
 \begin{example}{把积分方程变成二元方程}
@@ -221,26 +251,46 @@
 求 \(T\) 的非零特征值、对应的单位特征函数，并解积分方程 \(f+Tf=u+v\)。
 \end{example}
 \begin{solution}
-直接积分，得到 \(\int_0^1 u^2=1\)、\(\int_0^1uv=0\)、\(\int_0^1 v^2=1\)。若 \(a=\langle f,u\rangle\)、\(b=\langle f,v\rangle\)，把积分拆成四项可得
+\textbf{先找出核实际读取的两个数。}
+在实空间 $L^2[0,1]$ 中，常函数 $u$ 的范数为 $1$；另两项积分为
 \[
- Tf=(5a+2b)u+(2a+2b)v.
+ \int_0^1 uv\,dt=\sqrt3\,[t^2-t]_0^1=0,\qquad
+ \int_0^1v^2\,dt=3\int_0^1(4t^2-4t+1)\,dt=1.
 \]
-因此 \(T\) 在 \(\operatorname{span}\{u,v\}\) 上的矩阵正是 \(A\)，在正交补上为零。两组方向互相垂直，且 \(A=A^T\)，故 \(T\) 自伴；值域至多二维，故 \(T\) 紧。由同一个 \(Q\) 可得
+所以 $u,v$ 是一对标准正交向量。令 $a=\langle f,u\rangle$、
+$b=\langle f,v\rangle$；柯西--施瓦茨不等式保证这两个积分存在。
+将核的四项分别对 $t$ 积分，与 $t$ 无关的 $u(s),v(s)$ 可提出，于是
 \[
- \phi_6=(2u+v)/\sqrt5,\qquad
- \phi_1=(-u+2v)/\sqrt5,\qquad
- T\phi_6=6\phi_6,\quad T\phi_1=\phi_1.
+ Tf=(5a+2b)u+(2a+2b)v .
 \]
-积分方程的右端在二维子空间里，对等式取正交补分量，可知 \(f\) 的该分量为零。又
+这也说明该公式只由 $f$ 的 $L^2$ 等价类决定。
+
+\textbf{找全非零特征值。}
+记 $M=\operatorname{span}\{u,v\}$。在 $M^\perp$ 上有 $a=b=0$，故 $T=0$；
+在 $M$ 上，坐标矩阵是 $A=\begin{pmatrix}5&2\\2&2\end{pmatrix}$。
+这两个正交子空间上的作用分别为对称矩阵与零，因此 $T$ 自伴。
+其像包含在 $M$ 中，所以它是有限秩紧算子。
+若 $Tf=\lambda f$、$\lambda\ne0$，则 $f=Tf/\lambda\in M$，
+故求非零特征值绝不会遗漏 $M$ 以外的方向。
+由 $\det(\lambda I-A)=\lambda^2-7\lambda+6$ 得 $\lambda=6,1$；
+相应的单位特征函数可取
 \[
- u+v=\frac3{\sqrt5}\phi_6+\frac1{\sqrt5}\phi_1.
+ \phi_6=(2u+v)/\sqrt5,\qquad \phi_1=(-u+2v)/\sqrt5.
 \]
-于是解方程只需把两个系数分别除以 \(1+6\) 和 \(1+1\)：
+两者正交，代入上式分别得到 $6\phi_6,\phi_1$。各特征方向都是一维；
+在本题的实空间中，各自的相反数也是单位特征函数。
+
+\textbf{解方程并核对唯一性。}
+把 $f$ 写为 $c\phi_6+d\phi_1+h$，其中 $h\in M^\perp$。
+左边 $f+Tf=7c\phi_6+2d\phi_1+h$，右边
+$u+v=(3\phi_6+\phi_1)/\sqrt5$。按三个正交分量比较，得到
 \[
- f=\frac3{7\sqrt5}\phi_6+\frac1{2\sqrt5}\phi_1
- =\frac1{14}u+\frac27v.
+ h=0,\qquad c=\frac3{7\sqrt5},\qquad d=\frac1{2\sqrt5},
+ \qquad f=\frac1{14}u+\frac27v .
 \]
-代回得 \(Tf=\frac{13}{14}u+\frac57v\)，所以 \(f+Tf=u+v\)。在正交补上 \(I+T=I\)，在两个特征方向上乘数均不为零，故解唯一。复杂的积分形式之所以能化简，是因为算子的作用集中在一个二维平面内。
+代回，$Tf=(13/14)u+(5/7)v$，恰有 $f+Tf=u+v$。
+三个分量都已唯一确定。核的形式看似需要求一个未知函数，
+实际只读取 $a,b$ 两个坐标；正交补上的方程直接给出 $h=0$。
 \end{solution}
 
 \section{无穷维中需要重新检查的条件}
@@ -249,40 +299,70 @@
 令 \(S(x_1,x_2,\ldots)=(0,x_1,x_2,\ldots)\)。证明 \(S\) 保距离，求 \(S^*\)，并说明 \(S^*S=I\) 为何不能推出 \(SS^*=I\)。对前例的对角算子 \((Tx)_n=x_n/n\)，再算 \(S^*TS\)。
 \end{example}
 \begin{solution}
-插入一个零不改变平方和，所以 \(\|Sx-Sy\|^2=\|x-y\|^2\)。由
+\textbf{保距还差哪一条换基条件？}
+令 $H=\ell^2(\mathbb C)$。在任意两列的差前插入一个零，
+平方和不变，故 $\|Sx-Sy\|=\|x-y\|$。但 $Sx$ 的首项总是零，
+所以 $e_1=(1,0,\ldots)$ 没有原像。事实上若 $y_1=0$，
+删去其首项得到的尾列仍平方可和，是 $y$ 的原像；因而
+$\operatorname{ran}S=\{y:y_1=0\}=e_1^\perp$。
+$S$ 给出 $H$ 到这个闭子空间的等距双射，却不是 $H$ 到自身的酉变换。
+
+\textbf{伴随是哪一个算子？}
+令 $Ly=(y_2,y_3,\ldots)$，删项使 $\|Ly\|\leq\|y\|$。
+展开内积并将下标平移一位，得 $\langle Sx,y\rangle=\langle x,Ly\rangle$，
+这两个级数由柯西--施瓦茨不等式绝对收敛。因此 $S^*=L$。逐项计算：
 \[
- \langle Sx,y\rangle
- =\sum_{n\geq1}x_n\overline{y_{n+1}}
- =\langle x,(y_2,y_3,\ldots)\rangle
+ S^*Sx=x,\qquad SS^*y=(0,y_2,y_3,\ldots).
 \]
-得 \(S^*(y_1,y_2,\ldots)=(y_2,y_3,\ldots)\)。先插零后删第一项，得到 \(S^*S=I\)；先删第一项再插零，得到
+第二个复合是到 $e_1^\perp$ 的正交投影，对 $y=e_1$ 取值为零；
+它不是恒等算子。左逆可以撤销向右移动，却不能制造右移像中缺少的首坐标。
+
+\textbf{同样写成 $S^*TS$，为什么谱会变？}
+对例 4.3 的 $T$，
 \[
- SS^*(y_1,y_2,\ldots)=(0,y_2,y_3,\ldots).
-\]
-这说明值域是第一坐标为零的闭子空间，\(e_1\) 没有原像。计算得
-\[
-TSx=(0,x_1/2,x_2/3,\ldots).
-\]
-再用 \(S^*\) 去掉第一个坐标，得到
-\[
+ TSx=(0,x_1/2,x_2/3,\ldots),\qquad
  S^*TSx=(x_1/2,x_2/3,\ldots).
 \]
-其对角元素从 \(1/2\) 开始，原来属于 \(T\) 的特征值 \(1\) 消失了。此处的保距只发生在 \(\ell^2\) 到该子空间之间；对 \(T\) 的二次型而言，这是限制到该子空间再换坐标，不能当作整个空间上的正交相似。
+故 $e_n$ 在新算子下的特征值是 $1/(n+1)$。
+若 $S^*TSx=x$，则 $(1-1/(n+1))x_n=0$ 对所有 $n\geq1$ 成立，
+所以 $x=0$。原算子的特征值 $1$ 确实消失了。几何原因是
+原来的 $e_1$ 方向在 $\operatorname{ran}S$ 之外：
+这里先将 $T$ 限制到 $e_1^\perp$，再用 $S$ 识别坐标，
+与在整个空间中作满射的正交换基不同。
 \end{solution}
 
 \begin{example}{每个特征值都为正，等值集仍可能无界}
 对 \((Tx)_n=x_n/n\)，设 \(E=\{x:\langle Tx,x\rangle=1\}\)。证明 \(E\) 无界。再取 \(\varepsilon>0\)，求 \(E_\varepsilon=\{x:\langle (T+\varepsilon I)x,x\rangle=1\}\) 上 \(\|x\|\) 的最小值与上确界。
 \end{example}
 \begin{solution}
-有 \(\langle Tx,x\rangle=\sum_n |x_n|^2/n\)。对非零 \(x\) 该式总为正，但没有统一的正常数 \(m\) 使它对所有 \(x\) 都不小于 \(m\|x\|^2\)。事实上，\(x=\sqrt n\,e_n\) 属于 \(E\)，而其范数 \(\sqrt n\) 可任意大。
+\textbf{先区分两种“正”。}
+记 $q(x)=\langle Tx,x\rangle=\sum_{n\geq1}|x_n|^2/n$，其值为实数。
+若 $x\ne0$，至少有一项严格为正，故 $q(x)>0$。但在单位向量
+$e_n$ 上，$q(e_n)=1/n\to0$；不存在固定的 $m>0$ 使
+$q(x)\geq m\|x\|^2$ 对所有 $x$ 成立。要沿 $e_n$ 方向走到单位等值集，
+须解 $r^2/n=1$，即取 $x^{(n)}=\sqrt n\,e_n$。
+这些点都在 $E$ 上，而 $\|x^{(n)}\|=\sqrt n\to\infty$，故 $E$ 无界。
 
-对 \(x\in E_\varepsilon\)，由 \(0<\langle Tx,x\rangle\leq\|x\|^2\) 可得
+\textbf{加上 $\varepsilon I$ 后，哪些半径成为可能？}
+对 $x\in E_\varepsilon$ 有 $x\ne0$ 且
+$1=q(x)+\varepsilon\|x\|^2$。注意 $0<q(x)\leq\|x\|^2$，
+其中上界来自每个 $1/n\leq1$。代入即得
 \[
- \varepsilon\|x\|^2<1\leq (1+\varepsilon)\|x\|^2,
- \qquad \frac1{\sqrt{1+\varepsilon}}\leq\|x\|
- <\frac1{\sqrt{\varepsilon}}.
+ \varepsilon\|x\|^2<1\leq(1+\varepsilon)\|x\|^2,\qquad
+ \frac1{\sqrt{1+\varepsilon}}\leq\|x\|<\frac1{\sqrt\varepsilon}.
 \]
-取 \(x=e_1/\sqrt{1+\varepsilon}\) 达到下界；取 \(x_n=e_n/\sqrt{\varepsilon+1/n}\)，范数趋近右端，所以右端是上确界但取不到。有限维中，所有特征值为正便有正的最小特征值；无穷维中，即使算子在每个非零方向都给出正的二次型值，也要另查是否有统一的严格正下界。
+左端确实取到：在首坐标轴上取 $x=e_1/\sqrt{1+\varepsilon}$ 即可。
+右端取不到：若取到，等式将迫使 $q(x)=0$，与 $x\ne0$ 矛盾。
+取不到本身还不能证明它是上确界；为此对每个 $n$ 再取
+\[
+ y^{(n)}=\frac{e_n}{\sqrt{\varepsilon+1/n}}\in E_\varepsilon,
+ \qquad
+ \|y^{(n)}\|=\frac1{\sqrt{\varepsilon+1/n}}
+       \longrightarrow\frac1{\sqrt\varepsilon}.
+\]
+因此最小值是 $1/\sqrt{1+\varepsilon}$，上确界是
+$1/\sqrt\varepsilon$，而最大值不存在。$\varepsilon I$ 给每个方向的
+二次型补上了同一个正下界；这才使单位等值集有界。
 \end{solution}
 
 本章三个现象应分开：正交换坐标使二次型等值集保距对应；紧自伴条件提供特征向量基；谱的统一正下界控制等值集的大小。一般有界自伴算子的谱分解还能用投影来表达，下一章给出没有特征向量的例子。

@@ -4,7 +4,7 @@
 
 ```sh
 lean --version
-lake exe cache get Mathlib.Algebra.BigOperators.Ring.Finset Mathlib.Analysis.Calculus.Deriv.Add Mathlib.Analysis.Calculus.Deriv.Mul Mathlib.Analysis.Calculus.Deriv.Pow Mathlib.Analysis.Calculus.Deriv.Prod Mathlib.Analysis.InnerProductSpace.Adjoint Mathlib.Analysis.InnerProductSpace.PiL2 Mathlib.Analysis.InnerProductSpace.Projection Mathlib.Analysis.InnerProductSpace.l2Space Mathlib.Analysis.SpecialFunctions.Integrals Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv Mathlib.Data.Matrix.Notation Mathlib.Data.Real.Basic Mathlib.Data.Real.Sqrt Mathlib.LinearAlgebra.Matrix.Charpoly.Basic Mathlib.LinearAlgebra.Matrix.Charpoly.Coeff Mathlib.LinearAlgebra.Matrix.NonsingularInverse Mathlib.LinearAlgebra.Matrix.Spectrum Mathlib.MeasureTheory.Function.L2Space Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic Mathlib.MeasureTheory.Measure.Lebesgue.Basic Mathlib.Tactic.FieldSimp Mathlib.Tactic.FinCases Mathlib.Tactic.Linarith Mathlib.Tactic.NormNum Mathlib.Tactic.Positivity Mathlib.Tactic.Ring Mathlib.Topology.Order.LocalExtr
+lake exe cache get Mathlib.Algebra.Algebra.Spectrum.Basic Mathlib.Algebra.BigOperators.Ring.Finset Mathlib.Analysis.Calculus.Deriv.Add Mathlib.Analysis.Calculus.Deriv.Mul Mathlib.Analysis.Calculus.Deriv.Pow Mathlib.Analysis.Calculus.Deriv.Prod Mathlib.Analysis.Complex.CauchyIntegral Mathlib.Analysis.Complex.Conformal Mathlib.Analysis.Complex.RealDeriv Mathlib.Analysis.InnerProductSpace.Adjoint Mathlib.Analysis.InnerProductSpace.PiL2 Mathlib.Analysis.InnerProductSpace.Projection Mathlib.Analysis.InnerProductSpace.l2Space Mathlib.Analysis.Normed.Module.FiniteDimension Mathlib.Analysis.Normed.Operator.Compact Mathlib.Analysis.SpecialFunctions.Complex.Arg Mathlib.Analysis.SpecialFunctions.Exponential Mathlib.Analysis.SpecialFunctions.Integrals Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv Mathlib.Analysis.SpecificLimits.Basic Mathlib.Data.Matrix.Notation Mathlib.Data.Real.Basic Mathlib.Data.Real.Sqrt Mathlib.LinearAlgebra.Eigenspace.Basic Mathlib.LinearAlgebra.Matrix.Charpoly.Basic Mathlib.LinearAlgebra.Matrix.Charpoly.Coeff Mathlib.LinearAlgebra.Matrix.NonsingularInverse Mathlib.LinearAlgebra.Matrix.Spectrum Mathlib.MeasureTheory.Function.L2Space Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic Mathlib.MeasureTheory.Measure.Lebesgue.Basic Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar Mathlib.MeasureTheory.Measure.Lebesgue.VolumeOfBalls Mathlib.Tactic.FieldSimp Mathlib.Tactic.FinCases Mathlib.Tactic.Linarith Mathlib.Tactic.LinearCombination Mathlib.Tactic.Module Mathlib.Tactic.NormNum Mathlib.Tactic.Positivity Mathlib.Tactic.Ring Mathlib.Topology.Order.LocalExtr
 python3 check.py
 ```
 
@@ -46,6 +46,15 @@ LEAN_PATH=/path/to/matching/objects python3 check.py --lean /path/to/lean
 | 数学分析例 1.4 | [Example14](Example14.lean)：三个函数具有相同的退化 Hessian；分别证明严格极小、任意小邻域都有正负函数值、以及非严格极小。 |
 | 数学分析例 1.5 | [Example15](Example15.lean)：从椭圆与它的旋转像的实际参数导数得到相同的欧氏速度；对每个定向参数区间积分，得到四分之一弧和整个周长均相等。 |
 | 数学分析例 1.6 | [Example16](Example16.lean)：从实际一、二阶导数推导曲率；在两轴端点依次取值 $1/\sqrt6$、$6$，旋转后相应点的曲率大小不变。 |
+| 例 4.3 | [Diag43](Diag43.lean)、[Compact43](Compact43.lean)、[Spectrum43](Spectrum43.lean)。 |
+| 例 4.4 | [RankTwo44](RankTwo44.lean)、[Compact44](Compact44.lean)、[Kernel44](Kernel44.lean)、[Example44](Example44.lean)。 |
+| 例 4.5 | [Diag43](Diag43.lean)、[Example45](Example45.lean)。 |
+| 例 4.6 | [Diag43](Diag43.lean)、[Compact43](Compact43.lean)、[Quadratic46](Quadratic46.lean)、[Example46](Example46.lean)。 |
+| 例 5.2 | [Example52](Example52.lean)。 |
+| 例 6.1 | [Example61](Example61.lean)。 |
+| 例 6.2 | [Example62](Example62.lean)。 |
+| 例 6.3 | [Example63](Example63.lean)。 |
+| 例 6.5 | [Example65](Example65.lean)。 |
 
 单题检查示例：`python3 check.py --module Example35`。
 

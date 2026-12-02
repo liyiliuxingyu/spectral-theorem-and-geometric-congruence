@@ -20,6 +20,7 @@ REQUIRED = {MAIN, PDF, "题目核验索引.md", "check_index.py", "fonts/fetch_f
             "lean/MatrixCertificate.lean", "lean/EllipseCongruence.lean",
             "lean/check.py", "fonts/check_fandol.py"}
 REQUIRED.update({"lean/" + name + ".lean" for name in ('RotationAngle', 'OrthogonalCoordinates', 'SpectralTheorem', 'SpectralCongruence', 'Example21', 'Example22', 'Example23', 'Example24', 'Example25', 'EllipseCenter', 'EllipseForward', 'ChordLandmarks', 'EllipseClassification', 'Example26Algebra', 'Example26Geometry', 'Example26', 'Example31', 'Example32', 'HyperbolaGap', 'Example33', 'Example34', 'Example35', 'Example36', 'Example02', 'HeadRotation', 'Example41', 'ProjectionGeometry', 'Example42', 'FourierL2', 'FourierBridge', 'Example11', 'Example12', 'Example13', 'Example14', 'Example15', 'Example16')})
+REQUIRED.update(['lean/Compact43.lean', 'lean/Compact44.lean', 'lean/Diag43.lean', 'lean/Example44.lean', 'lean/Example45.lean', 'lean/Example46.lean', 'lean/Example52.lean', 'lean/Example61.lean', 'lean/Example62.lean', 'lean/Example63.lean', 'lean/Example65.lean', 'lean/Kernel44.lean', 'lean/Quadratic46.lean', 'lean/RankTwo44.lean', 'lean/Spectrum43.lean'])
 REFS = re.compile(r"\\(input|include|includegraphics)\*?\s*(?:\[[^]]*\]\s*)?\{([^{}]+)\}")
 
 

@@ -1,0 +1,535 @@
+{
+  "基线": "5d681f253da169fa6f0578ea8e34653b2dce3daf",
+  "Lean": "4.19.0",
+  "模块数": 53,
+  "登记声明数": 595,
+  "说明": "每项公理与 lean/check.py 中相应白名单单独比对；每个模块的哈希是包内源文件的 SHA-256。运行 python3 lean/check.py 可在锁定环境从源码重新审计。",
+  "模块": {
+    "MatrixCertificate.lean": {
+      "sha256": "942cdf1b3b28e0fe4f34a473901a2607d3a95a5656a4e1cc63409a0ab06ef6d2",
+      "声明数": 3,
+      "出现的公理": [],
+      "依据": "公开基线 5d681f2：相同源码及其连续复编日志"
+    },
+    "EllipseCongruence.lean": {
+      "sha256": "5d1cdcb565a5c32c77c58949ab823215403be0edb52b0a8a79190fe926bcfa71",
+      "声明数": 8,
+      "出现的公理": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "依据": "公开基线 5d681f2：相同源码及其连续复编日志"
+    },
+    "RotationAngle.lean": {
+      "sha256": "45fa24e28a9096d257c9cd2a14019722521d7533d883b6bdebbde9fa547f7ddc",
+      "声明数": 3,
+      "出现的公理": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "依据": "公开基线 5d681f2：相同源码及其连续复编日志"
+    },
+    "OrthogonalCoordinates.lean": {
+      "sha256": "0a7f22a6baca3bd45f979b69e724b161a9561eeaab50c5819af258f339330cc2",
+      "声明数": 5,
+      "出现的公理": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "依据": "公开基线 5d681f2：相同源码及其连续复编日志"
+    },
+    "SpectralTheorem.lean": {
+      "sha256": "541d10e245a2d7819c41cfd5fc8e9e911e22ee6ff2e26e2bdc929eabe4331f58",
+      "声明数": 2,
+      "出现的公理": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "依据": "公开基线 5d681f2：相同源码及其连续复编日志"
+    },
+    "SpectralCongruence.lean": {
+      "sha256": "13c771cb873c2feac00704bc04a00d4da044d8b99c4fb7c5fba204954166512c",
+      "声明数": 4,
+      "出现的公理": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "依据": "公开基线 5d681f2：相同源码及其连续复编日志"
+    },
+    "Example21.lean": {
+      "sha256": "0ba92bcd0a410375ecd64d920a952f82f7c46c14111a5e1bad217ee3f1fb338b",
+      "声明数": 17,
+      "出现的公理": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "依据": "公开基线 5d681f2：相同源码及其连续复编日志"
+    },
+    "Example22.lean": {
+      "sha256": "aefda4df211775ba8ac92e450345426ba9e3b4cc101f3fe94a26b041cb624ae4",
+      "声明数": 8,
+      "出现的公理": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "依据": "公开基线 5d681f2：相同源码及其连续复编日志"
+    },
+    "Example23.lean": {
+      "sha256": "20a5076ecdf1db6c4147b1cebecde2522852ae671ed51837eef66f4fd1c1247f",
+      "声明数": 16,
+      "出现的公理": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "依据": "公开基线 5d681f2：相同源码及其连续复编日志"
+    },
+    "Example24.lean": {
+      "sha256": "c6cca716e20c19fea8c57e4af662ab53c981b8e742a81025985f6f63ffca838a",
+      "声明数": 17,
+      "出现的公理": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "依据": "公开基线 5d681f2：相同源码及其连续复编日志"
+    },
+    "Example25.lean": {
+      "sha256": "98930e33ecac8a2331c0d14f2da9969b9c088506ae900abbc53d695a5c6fa99e",
+      "声明数": 17,
+      "出现的公理": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "依据": "公开基线 5d681f2：相同源码及其连续复编日志"
+    },
+    "EllipseCenter.lean": {
+      "sha256": "c9e644e46e3e185332a27c161639ca984dde80da83a7853fbcc20706d7311015",
+      "声明数": 4,
+      "出现的公理": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "依据": "公开基线 5d681f2：相同源码及其连续复编日志"
+    },
+    "EllipseForward.lean": {
+      "sha256": "cc1be4035de298c17bd84128583b483e80133ee19ccc2b20066a07780163d265",
+      "声明数": 3,
+      "出现的公理": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "依据": "公开基线 5d681f2：相同源码及其连续复编日志"
+    },
+    "ChordLandmarks.lean": {
+      "sha256": "173cb585c986d9dc85dc70aadb6e9255c4fc2b3c7b79014ca1e3cff53a7e9816",
+      "声明数": 2,
+      "出现的公理": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "依据": "公开基线 5d681f2：相同源码及其连续复编日志"
+    },
+    "EllipseClassification.lean": {
+      "sha256": "61d3ef41317a91cd9b8b1b730b66ef7fe1cab9090462da1072ac74f756abe8fa",
+      "声明数": 5,
+      "出现的公理": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "依据": "公开基线 5d681f2：相同源码及其连续复编日志"
+    },
+    "Example26Algebra.lean": {
+      "sha256": "45df02803bf1436f928e1e17fd069a82f44bbd66872fd07172a4edd0542d9c07",
+      "声明数": 15,
+      "出现的公理": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "依据": "公开基线 5d681f2：相同源码及其连续复编日志"
+    },
+    "Example26Geometry.lean": {
+      "sha256": "d02283317e236f3ea3f5205ed9b6c89a1e27c98eb6a660700eca27888a7b0b35",
+      "声明数": 19,
+      "出现的公理": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "依据": "公开基线 5d681f2：相同源码及其连续复编日志"
+    },
+    "Example26.lean": {
+      "sha256": "b700adc2550fa30b760c1d2d31fd8530140cfc518b687af27aedb5277b566a07",
+      "声明数": 6,
+      "出现的公理": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "依据": "公开基线 5d681f2：相同源码及其连续复编日志"
+    },
+    "Example31.lean": {
+      "sha256": "c00443f9437f0a7264f6d6d9a5c2a9968f8282b1e6208ebfc0e6d57991e17201",
+      "声明数": 19,
+      "出现的公理": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "依据": "公开基线 5d681f2：相同源码及其连续复编日志"
+    },
+    "Example32.lean": {
+      "sha256": "36006c70efa097badc38fa6ebcb882d78badc3395b830919cac32fce6289e575",
+      "声明数": 17,
+      "出现的公理": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "依据": "公开基线 5d681f2：相同源码及其连续复编日志"
+    },
+    "HyperbolaGap.lean": {
+      "sha256": "c6fb4723a71a222c86d5d8167f077a664f075e076f36cc2900673f74e82b8f58",
+      "声明数": 6,
+      "出现的公理": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "依据": "公开基线 5d681f2：相同源码及其连续复编日志"
+    },
+    "Example33.lean": {
+      "sha256": "8e09c26ac563f76093b471f23804d9ecefe2c63161d88c928f96dd46648aa9e3",
+      "声明数": 21,
+      "出现的公理": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "依据": "公开基线 5d681f2：相同源码及其连续复编日志"
+    },
+    "Example34.lean": {
+      "sha256": "bc3c63c1465611da4510056e299c514262cd59d68b45f8dce227185cbf736444",
+      "声明数": 16,
+      "出现的公理": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "依据": "公开基线 5d681f2：相同源码及其连续复编日志"
+    },
+    "Example35.lean": {
+      "sha256": "2e7db849596abe11f9c0bb23ef66af512e75b1f85142d7a4bc54a45daf54498b",
+      "声明数": 10,
+      "出现的公理": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "依据": "公开基线 5d681f2：相同源码及其连续复编日志"
+    },
+    "Example36.lean": {
+      "sha256": "c315fcee4da1898d43e1df27720fe45d76a4253052baa6e4238ee86e20677fb4",
+      "声明数": 17,
+      "出现的公理": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "依据": "公开基线 5d681f2：相同源码及其连续复编日志"
+    },
+    "Example02.lean": {
+      "sha256": "0fe347242c30a4246599bbd88afa6b174b43ff73ce7244513590db84869285cb",
+      "声明数": 6,
+      "出现的公理": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "依据": "公开基线 5d681f2：相同源码及其连续复编日志"
+    },
+    "HeadRotation.lean": {
+      "sha256": "e45eec7ad4bb0cf610ce53e062d56228112d64ec924a82a6ca8ecb0accc65d55",
+      "声明数": 18,
+      "出现的公理": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "依据": "公开基线 5d681f2：相同源码及其连续复编日志"
+    },
+    "Example41.lean": {
+      "sha256": "6f35721050bf24bd0517da426315c862def44a52f1dc1aecc72de41cc2e41a5e",
+      "声明数": 15,
+      "出现的公理": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "依据": "公开基线 5d681f2：相同源码及其连续复编日志"
+    },
+    "ProjectionGeometry.lean": {
+      "sha256": "2d1bf8e043393c1f2409d035f68dc6397cd88b2253a7e5408a14c4fe58046b77",
+      "声明数": 8,
+      "出现的公理": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "依据": "公开基线 5d681f2：相同源码及其连续复编日志"
+    },
+    "Example42.lean": {
+      "sha256": "28b6677ba319a85708ae657ac51b254ef3bbc7846c9d32aa6fdcc7836b72bf26",
+      "声明数": 21,
+      "出现的公理": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "依据": "公开基线 5d681f2：相同源码及其连续复编日志"
+    },
+    "FourierL2.lean": {
+      "sha256": "ed2ef29389af158e2107cb93a1dea1c9403f3405b8261b244e96387d337997a0",
+      "声明数": 5,
+      "出现的公理": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "依据": "公开基线 5d681f2：相同源码及其连续复编日志"
+    },
+    "FourierBridge.lean": {
+      "sha256": "13ae60d5f1767fbdb6eb949d6775e6820685f4b3332da1394ceb9d0d36511831",
+      "声明数": 11,
+      "出现的公理": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "依据": "公开基线 5d681f2：相同源码及其连续复编日志"
+    },
+    "Example11.lean": {
+      "sha256": "22bad41d53892648f4a325d20bfc49c3371b477a7c829b0319450b20030ae84a",
+      "声明数": 14,
+      "出现的公理": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "依据": "公开基线 5d681f2：相同源码及其连续复编日志"
+    },
+    "Example12.lean": {
+      "sha256": "bab5ec58f3be04298f6c64a6207a6fa1810972e923ac5bd74d26fb42b6bf10bd",
+      "声明数": 18,
+      "出现的公理": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "依据": "公开基线 5d681f2：相同源码及其连续复编日志"
+    },
+    "Example13.lean": {
+      "sha256": "b615859c7b4dc96ee45ef915e071097a307ab1e3171db6739495b2225c7490f3",
+      "声明数": 17,
+      "出现的公理": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "依据": "公开基线 5d681f2：相同源码及其连续复编日志"
+    },
+    "Example14.lean": {
+      "sha256": "e11704291249a65f88835872619c244a4aacce8065e2c118ca2dc8c0b7bc5651",
+      "声明数": 19,
+      "出现的公理": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "依据": "公开基线 5d681f2：相同源码及其连续复编日志"
+    },
+    "Example15.lean": {
+      "sha256": "1df0ead780f8eab4010025eb71c8d417f3e5d95043386d1073aabb03437a55da",
+      "声明数": 20,
+      "出现的公理": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "依据": "公开基线 5d681f2：相同源码及其连续复编日志"
+    },
+    "Example16.lean": {
+      "sha256": "d68ab1d5f2b519a71c2a0a89658514be57098113f8d0bb0c5a5305a45e142086",
+      "声明数": 17,
+      "出现的公理": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "依据": "公开基线 5d681f2：相同源码及其连续复编日志"
+    },
+    "Compact43.lean": {
+      "sha256": "6f74f1e513d0073b84f4f53da3745f73ec7efad9fbc435262e8b74e1ac1585e9",
+      "声明数": 6,
+      "出现的公理": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "依据": "本次锁定工具链编译；逐项比对 Lean 公理输出"
+    },
+    "Compact44.lean": {
+      "sha256": "b302c03d935e23b004160528593455cf5553fc3cb82be77320aad14714acb065",
+      "声明数": 4,
+      "出现的公理": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "依据": "本次锁定工具链编译；逐项比对 Lean 公理输出"
+    },
+    "Diag43.lean": {
+      "sha256": "4bffc10489802cf6ecea8c75af2fbc005d8131e930c1b995437fd3ed734fb1f7",
+      "声明数": 9,
+      "出现的公理": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "依据": "本次锁定工具链编译；逐项比对 Lean 公理输出"
+    },
+    "Example44.lean": {
+      "sha256": "d74e09481e71830352f6d08483b7f3fd21201a3788a226fdc8a1212bd77670c0",
+      "声明数": 12,
+      "出现的公理": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "依据": "本次锁定工具链编译；逐项比对 Lean 公理输出"
+    },
+    "Example45.lean": {
+      "sha256": "c46c1360f279c5f938dfdb81411724d44195a91848c3d8bc6134fc0605008a5a",
+      "声明数": 18,
+      "出现的公理": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "依据": "本次锁定工具链编译；逐项比对 Lean 公理输出"
+    },
+    "Example46.lean": {
+      "sha256": "2ee9cfb77b551a9876f24b3aea57336e7b4b07d7f6ff4fcde5baf9227f54aacb",
+      "声明数": 12,
+      "出现的公理": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "依据": "本次锁定工具链编译；逐项比对 Lean 公理输出"
+    },
+    "Example52.lean": {
+      "sha256": "64b64aa5f0c0c1978f740ecc3ab9d94958a6f61a0bda0216d5c704333586ac8e",
+      "声明数": 11,
+      "出现的公理": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "依据": "本次锁定工具链编译；逐项比对 Lean 公理输出"
+    },
+    "Example61.lean": {
+      "sha256": "ab9921b9189b47be038d4092e4e895e9cbace07aea3623df3d397d2955406d3a",
+      "声明数": 7,
+      "出现的公理": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "依据": "本次锁定工具链编译；逐项比对 Lean 公理输出"
+    },
+    "Example62.lean": {
+      "sha256": "0ad95cc154bace8a34b8929c0699b5be70d6d5ddfd0cac4e965719ae43dd07cf",
+      "声明数": 9,
+      "出现的公理": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "依据": "本次锁定工具链编译；逐项比对 Lean 公理输出"
+    },
+    "Example63.lean": {
+      "sha256": "6bd827ad278dd5acad59fd51da06332652c0b3a0b776ec201416be653be2892e",
+      "声明数": 10,
+      "出现的公理": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "依据": "本次锁定工具链编译；逐项比对 Lean 公理输出"
+    },
+    "Example65.lean": {
+      "sha256": "20dccce25571f828ad5a97cad58d5307a3ac524b836204719797fd0edb3c3862",
+      "声明数": 8,
+      "出现的公理": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "依据": "本次锁定工具链编译；逐项比对 Lean 公理输出"
+    },
+    "Kernel44.lean": {
+      "sha256": "06be1c32a3a4dc44594538286e593d8934577b10f463e6ab4b938268bf774eba",
+      "声明数": 15,
+      "出现的公理": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "依据": "本次锁定工具链编译；逐项比对 Lean 公理输出"
+    },
+    "Quadratic46.lean": {
+      "sha256": "89ad0cf68177142594f89ed53830b9ab7a10cd74f7b48d34713506746c979ca1",
+      "声明数": 7,
+      "出现的公理": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "依据": "本次锁定工具链编译；逐项比对 Lean 公理输出"
+    },
+    "RankTwo44.lean": {
+      "sha256": "eb6f8c40a2072567c6eba59e1998d471efc2ae18865b7d0bed57d1303d6d99a3",
+      "声明数": 8,
+      "出现的公理": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "依据": "本次锁定工具链编译；逐项比对 Lean 公理输出"
+    },
+    "Spectrum43.lean": {
+      "sha256": "347d1b5f3a82a1fc86a6e757129b12c1e36f20222ec5a25d4e4d79b4005c01e5",
+      "声明数": 10,
+      "出现的公理": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "依据": "本次锁定工具链编译；逐项比对 Lean 公理输出"
+    }
+  }
+}
