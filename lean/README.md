@@ -4,7 +4,7 @@
 
 ```sh
 lean --version
-lake exe cache get Mathlib.Algebra.BigOperators.Ring.Finset Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic Mathlib.Data.Matrix.Notation Mathlib.Data.Real.Basic Mathlib.Data.Real.Sqrt Mathlib.LinearAlgebra.Matrix.Charpoly.Basic Mathlib.LinearAlgebra.Matrix.Charpoly.Coeff Mathlib.LinearAlgebra.Matrix.Spectrum Mathlib.Tactic.FieldSimp Mathlib.Tactic.FinCases Mathlib.Tactic.Linarith Mathlib.Tactic.NormNum Mathlib.Tactic.Ring
+lake exe cache get Mathlib.Algebra.BigOperators.Ring.Finset Mathlib.Analysis.InnerProductSpace.PiL2 Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic Mathlib.Data.Matrix.Notation Mathlib.Data.Real.Basic Mathlib.Data.Real.Sqrt Mathlib.LinearAlgebra.Matrix.Charpoly.Basic Mathlib.LinearAlgebra.Matrix.Charpoly.Coeff Mathlib.LinearAlgebra.Matrix.NonsingularInverse Mathlib.LinearAlgebra.Matrix.Spectrum Mathlib.Tactic.FieldSimp Mathlib.Tactic.FinCases Mathlib.Tactic.Linarith Mathlib.Tactic.NormNum Mathlib.Tactic.Ring
 python3 check.py
 ```
 
@@ -33,8 +33,12 @@ LEAN_PATH=/path/to/matching/objects python3 check.py --lean /path/to/lean
 | 例 2.6：两个几何证明 | [对称部分、主轴与分类反证](Example26Geometry.lean)；[最大弦长平方与非等距](Example26.lean)。 |
 | 例 3.1：两次反射的次序 | [任意角的矩阵乘积、保距及具体点像](Example31.lean)。 |
 | 例 3.2：四个转动 | [轨道、稳定子与区分两个点集的见证](Example32.lean)。 |
+| 例 3.3：四个正交矩阵 | [互异特征轴各自反向](Example33.lean)，计算所有解及行列式。 |
+| 例 3.4：允许混合哪些方向 | [三维稳定子的双向分类](Example34.lean)，区分一维和二维特征空间。 |
+| 例 3.5：合同但不全等 | [分支间的最短距离与换元](HyperbolaGap.lean)；[四点距离排除保距映射](Example35.lean)。 |
+| 例 3.6：斜反射 | [二元群、平均内积及可逆坐标变换](Example36.lean)。 |
 
-单题检查示例：`python3 check.py --module Example32`。
+单题检查示例：`python3 check.py --module Example35`。
 
 只复验例 2.5 的双向判据及其本地依赖，可进入本目录执行 `python3 check.py --module EllipseClassification`。三点定位补充可用 `python3 check.py --module ChordLandmarks` 单查。省略 `--module` 会运行全部模块。
 
