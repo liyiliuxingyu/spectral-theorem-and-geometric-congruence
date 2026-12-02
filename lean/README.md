@@ -4,7 +4,7 @@
 
 ```sh
 lean --version
-lake exe cache get Mathlib.Algebra.BigOperators.Ring.Finset Mathlib.Analysis.InnerProductSpace.PiL2 Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic Mathlib.Data.Matrix.Notation Mathlib.Data.Real.Basic Mathlib.Data.Real.Sqrt Mathlib.LinearAlgebra.Matrix.Charpoly.Basic Mathlib.LinearAlgebra.Matrix.Charpoly.Coeff Mathlib.LinearAlgebra.Matrix.NonsingularInverse Mathlib.LinearAlgebra.Matrix.Spectrum Mathlib.Tactic.FieldSimp Mathlib.Tactic.FinCases Mathlib.Tactic.Linarith Mathlib.Tactic.NormNum Mathlib.Tactic.Ring
+lake exe cache get Mathlib.Algebra.BigOperators.Ring.Finset Mathlib.Analysis.Calculus.Deriv.Add Mathlib.Analysis.Calculus.Deriv.Mul Mathlib.Analysis.Calculus.Deriv.Pow Mathlib.Analysis.Calculus.Deriv.Prod Mathlib.Analysis.InnerProductSpace.Adjoint Mathlib.Analysis.InnerProductSpace.PiL2 Mathlib.Analysis.InnerProductSpace.Projection Mathlib.Analysis.InnerProductSpace.l2Space Mathlib.Analysis.SpecialFunctions.Integrals Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv Mathlib.Data.Matrix.Notation Mathlib.Data.Real.Basic Mathlib.Data.Real.Sqrt Mathlib.LinearAlgebra.Matrix.Charpoly.Basic Mathlib.LinearAlgebra.Matrix.Charpoly.Coeff Mathlib.LinearAlgebra.Matrix.NonsingularInverse Mathlib.LinearAlgebra.Matrix.Spectrum Mathlib.MeasureTheory.Function.L2Space Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic Mathlib.MeasureTheory.Measure.Lebesgue.Basic Mathlib.Tactic.FieldSimp Mathlib.Tactic.FinCases Mathlib.Tactic.Linarith Mathlib.Tactic.NormNum Mathlib.Tactic.Positivity Mathlib.Tactic.Ring Mathlib.Topology.Order.LocalExtr
 python3 check.py
 ```
 
@@ -37,6 +37,15 @@ LEAN_PATH=/path/to/matching/objects python3 check.py --lean /path/to/lean
 | 例 3.4：允许混合哪些方向 | [三维稳定子的双向分类](Example34.lean)，区分一维和二维特征空间。 |
 | 例 3.5：合同但不全等 | [分支间的最短距离与换元](HyperbolaGap.lean)；[四点距离排除保距映射](Example35.lean)。 |
 | 例 3.6：斜反射 | [二元群、平均内积及可逆坐标变换](Example36.lean)。 |
+| 导读例 0.2 | [伸缩、弦长与刚体运动](Example02.lean)。 |
+| 例 4.1 | [无限序列上的旋转](HeadRotation.lean)与[伴随共轭及等值集等距](Example41.lean)。 |
+| 例 4.2 | [一般正交投影](ProjectionGeometry.lean)、[具体的三角积分](Example42.lean)、[归一化测度和 L² 等价类](FourierL2.lean)、[实际投影、误差和唯一性](FourierBridge.lean)。 |
+| 数学分析例 1.1 | [Example11](Example11.lean)：在单位圆上证明二次型的最值为 6 和 1，给出所有取等方向。 |
+| 数学分析例 1.2 | [Example12](Example12.lean)：将沿任意方向的导数写成乘子条件；分类三个候选值，并用平方和独立证明全局上下界、取等条件和达到性。 |
+| 数学分析例 1.3 | [Example13](Example13.lean)：验证含三次项的函数在具体穿孔邻域内严格大于原点值，说明余项为何不能改变极小性。 |
+| 数学分析例 1.4 | [Example14](Example14.lean)：三个函数具有相同的退化 Hessian；分别证明严格极小、任意小邻域都有正负函数值、以及非严格极小。 |
+| 数学分析例 1.5 | [Example15](Example15.lean)：从椭圆与它的旋转像的实际参数导数得到相同的欧氏速度；对每个定向参数区间积分，得到四分之一弧和整个周长均相等。 |
+| 数学分析例 1.6 | [Example16](Example16.lean)：从实际一、二阶导数推导曲率；在两轴端点依次取值 $1/\sqrt6$、$6$，旋转后相应点的曲率大小不变。 |
 
 单题检查示例：`python3 check.py --module Example35`。
 

@@ -14,12 +14,12 @@ ROOT = Path(__file__).resolve().parent
 MAIN = "谱定理与全等.tex"
 PDF = "谱定理与全等_逐节例题加强版.pdf"
 MANIFEST = "SHA256SUMS"
-REQUIRED = {MAIN, PDF, "接续说明.md", "接续状态.md", "工具链记录.md",
+REQUIRED = {MAIN, PDF, "题目核验索引.md", "check_index.py", "fonts/fetch_fandol.py", "接续说明.md", "接续状态.md", "工具链记录.md",
             "编译说明.txt", "build.py", "verify.py", "lean/README.md",
             "lean/lean-toolchain", "lean/lakefile.toml", "lean/lake-manifest.json",
             "lean/MatrixCertificate.lean", "lean/EllipseCongruence.lean",
             "lean/check.py", "fonts/check_fandol.py"}
-REQUIRED.update({"lean/" + name + ".lean" for name in ('RotationAngle', 'OrthogonalCoordinates', 'SpectralTheorem', 'SpectralCongruence', 'Example21', 'Example22', 'Example23', 'Example24', 'Example25', 'EllipseCenter', 'EllipseForward', 'ChordLandmarks', 'EllipseClassification', 'Example26Algebra', 'Example26Geometry', 'Example26', 'Example31', 'Example32', 'HyperbolaGap', 'Example33', 'Example34', 'Example35', 'Example36')})
+REQUIRED.update({"lean/" + name + ".lean" for name in ('RotationAngle', 'OrthogonalCoordinates', 'SpectralTheorem', 'SpectralCongruence', 'Example21', 'Example22', 'Example23', 'Example24', 'Example25', 'EllipseCenter', 'EllipseForward', 'ChordLandmarks', 'EllipseClassification', 'Example26Algebra', 'Example26Geometry', 'Example26', 'Example31', 'Example32', 'HyperbolaGap', 'Example33', 'Example34', 'Example35', 'Example36', 'Example02', 'HeadRotation', 'Example41', 'ProjectionGeometry', 'Example42', 'FourierL2', 'FourierBridge', 'Example11', 'Example12', 'Example13', 'Example14', 'Example15', 'Example16')})
 REFS = re.compile(r"\\(input|include|includegraphics)\*?\s*(?:\[[^]]*\]\s*)?\{([^{}]+)\}")
 
 

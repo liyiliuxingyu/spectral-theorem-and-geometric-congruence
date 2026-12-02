@@ -1,6 +1,6 @@
 # Fandol 字体核验
 
-本目录只提供校验脚本和来源记录，**没有分发原始字库**。讲义 PDF 已嵌入阅读所需的字体子集；重新编译仍需在本机准备完整的 TeX 字体环境。
+本目录提供校验脚本、可选的固定版本取回脚本和来源记录，**没有分发原始字库**。讲义 PDF 已嵌入阅读所需的字体子集；重新编译仍需在本机准备完整的 TeX 字体环境。
 
 ## 固定来源
 
@@ -12,6 +12,30 @@
   - SHA-256：`bc612f810ba56397700b678adecd43613f35a6fce9f4204c3357b874709843d0`
 
 字体包内的 OTF 位于 `fonts/opentype/public/fandol/`；文档包内的原始说明和许可证位于 `doc/fonts/fandol/README`、`doc/fonts/fandol/COPYING`。上游说明声明采用 GPL 与字体嵌入例外。上述文件是发行用 OTF 和配套文档；本记录不将它们称为已取得首选字型编辑源的完整源码包。
+
+## 原字库交付的核实范围
+
+已逐项检查上述两个固定归档：运行时包只有八个 OTF 和 TeX Live 包记录；文档包只有原始 README、COPYING 和包记录。原始 README 记载使用 FontForge、Inkscape 编辑轮廓、AFDKO 编译 OTF，但这两份归档中没有相应的编辑文件或构建脚本；[CTAN 上游文件页](https://ctan.org/tex-archive/obsolete/fonts/fandol)也没有提供足以核实这些编辑源的文件。这里的结论限于已核实的归档与上游文件列表，不断言编辑源从未在其他地方发布。
+
+[GPLv3 第 1、6 节](https://www.gnu.org/licenses/gpl-3.0.en.html)区分修改作品所首选的源形式与非源形式，并规定非源形式交付所对应的源码条件。随包的字体例外针对把字体嵌入文档的情形，不能据此确认独立再分发原 OTF 时的源码条件已经满足。因为尚未核实首选编辑源，本仓库没有把三个 OTF 连同发行说明重新打包公开。以下脚本让需要重编的读者从上游历史原址取得并核验原归档，保留原始许可证；不声称这些归档已经构成完整编辑源码交付。
+
+## 可选取回及离线准备
+
+在工程根目录运行下列命令，默认只显示操作提示，不联网、不创建输出目录：
+
+```sh
+python3 fonts/fetch_fandol.py
+
+# 明确联网：从上列两个固定 HTTPS 地址下载并校验
+python3 fonts/fetch_fandol.py --download
+
+# 离线：目录中须已包含 fandol.tar.xz 和 fandol.doc.tar.xz
+python3 fonts/fetch_fandol.py --archive-dir /path/to/archives
+```
+
+默认输出到用户目录下的 `.cache/spectral-theorem-and-geometric-congruence/fandol-0.3/`，不写入工程树；可以用 `--destination /path/to/new-directory` 指定一个尚不存在的目录。脚本先核对两个完整归档的长度和 SHA-256，再核对并提取三个指定 OTF 与原始 README/COPYING。它不使用归档自带的路径直接解压，也不接受符号链接；失败时不生成完成的输出目录。
+
+输出含 `archives/`（两个未修改归档）、`otf/`（三个未修改 OTF）、`upstream/`（原始许可证与说明）和记录来源与散列的 `MANIFEST.json`。可在联网机器上完成此步骤，再把整个目录带到离线机器；已经有两个归档时使用 `--archive-dir` 即可全程离线核验。脚本不安装字体、不运行字体缓存、不修改 TeX 配置，字体安装仍由本机 TeX 环境管理。这只准备本版所需的三个中文原字体，不能代替完整的 TeX 离线环境；主文档的标准 `ctexbook` 默认排版保持不变。请勿把下载目录误加入本仓库。
 
 ## 使用方法
 
