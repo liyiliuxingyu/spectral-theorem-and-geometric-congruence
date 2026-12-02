@@ -51,4 +51,4 @@ build.py 连续编译三遍，写到 build/谱定理与全等.pdf，随包 PDF �
 也可在根目录直接运行 xelatex -interaction=nonstopmode -halt-on-error 谱定理与全等.tex，重复到引用稳定。
 pdfinfo、pdftotext、pdffonts（Poppler）用于附加检查，不是构建依赖。
 
-随包 PDF 是本次由现行源码编译的 45 页答案讲义。默认双面排版中，章节从右页开始而出现的留白属于正常分页。
+随包 PDF 是本次由现行源码编译的 47 页答案讲义。默认双面排版中，章节从右页开始而出现的留白属于正常分页。
